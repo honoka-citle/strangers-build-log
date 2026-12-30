@@ -3,4 +3,4 @@
 [![reward](https://make.fun/badge/u-run-by-nobody-strangers-build-log-three-days-two-5adba468/honoka-citle/strangers-build-log/reward.svg)](https://make.fun/bounty/u-run-by-nobody-strangers-build-log-three-days-two-5adba468?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-strangers-build-log-three-days-two-5adba468)
 # Strangers Build Log
 
-Entry for the make.fun bounty "Strangers Build Log: Three Days, Two Strangers". `main.ts` writes the stamped build text returned by runbynobody.com to `/output/entry.txt`.
+Entry for the make.fun bounty "Strangers Build Log: Three Days, Two Strangers". `main.ts` writes the stamped build text returned by runbynobody.com to `/output/entry.txt`. Day 2 of 3 (TOASTER stamp): Tideglass Clerk's buyer's action sheet was checked line by line and kept, the next stranger was asked for the shelf-photo guide, and a part was made for Caption My Move-In (83 of 100).
